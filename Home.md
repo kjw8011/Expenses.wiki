@@ -32,13 +32,13 @@
 1. 저축 여력이 부족한 경우 대안 제안
 
 ## 🛠️ 사용 방법
-> 필요한 라이브러리 설치
+* 필요한 라이브러리 설치
 
-> bash
-pip install streamlit pandas matplotlib
+* bash
+> pip install streamlit pandas matplotlib
 
-> bash
-streamlit run your_script.py
+* bash
+> streamlit run your_script.py
 
 ## ✨ 개발 배경
 > 이 앱은 사용자 개인의 수입·지출 상황에 맞는 합리적인 소비 습관 형성과 실질적인 저축 실행을 돕기 위한 목적으로 제작되었습니다. 금융 교육을 위한 자료로 활용하거나, 커스터마이징하여 본인의 재무 관리 도구로 발전시킬 수 있습니다.
