@@ -32,7 +32,7 @@
 1. 저축 여력이 부족한 경우 대안 제안
 
 ## 🛠️ 사용 방법
-* 필요한 라이브러리 설치
+### 필요한 라이브러리 설치
 
 * bash
 > pip install streamlit pandas matplotlib
