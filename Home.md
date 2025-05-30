@@ -37,6 +37,7 @@
 * bash
 > pip install streamlit pandas matplotlib
 
+### 소스 코드 파일 저장 후 실행
 * bash
 > streamlit run your_script.py
 
